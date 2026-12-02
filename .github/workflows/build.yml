@@ -40,7 +40,7 @@ jobs:
 
   check:
     name: fmt, clippy, test
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       # Installs the toolchain (and rustfmt/clippy) pinned in rust-toolchain.toml.
@@ -52,7 +52,7 @@ jobs:
 
   msrv:
     name: msrv — rust-version is the toolchain we build with
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - name: rust-version and rust-toolchain.toml agree
@@ -75,7 +75,7 @@ jobs:
 
   audit:
     name: cargo audit
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - uses: taiki-e/install-action@v2
@@ -89,7 +89,7 @@ jobs:
   # embedder, and nothing else in this matrix would catch it.
   library-only:
     name: library without the CLI
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
       - run: rustup toolchain install
