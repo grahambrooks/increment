@@ -1672,7 +1672,7 @@ dependencies = [
 
 [[package]]
 name = "increment"
-version = "2026.11.3"
+version = "2026.12.3"
 dependencies = [
  "anstream",
  "anstyle",
